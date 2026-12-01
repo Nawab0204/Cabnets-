@@ -1,0 +1,8 @@
+{
+  "name": "Devine Timberworks",
+  "description": "Bespoke media walls, custom storage units, and decorative timber wall panelling designed and installed by Devine Timberworks in Galway, Ireland.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
